@@ -22,9 +22,10 @@ The project is written in JavaScript running on Node 22 (the latest LTS version)
 - ESM is used as far as possible instead of CommonJS modules for reability's sake and to make use of more modern features like asynchronous loading, tree-shaking and top-level await in modules.
 - Jest was chosen as the standard de facto JavaScript testing library.
 - Prettier was chosen for code formatting.
-- ESLint was chosen as the standard for enforcing code standards. The Airbnb base ruleset was used as a base styleguide to match common styleguides in the JS ecosystem.
+- ESLint was chosen as the standard for enforcing code standards. The Airbnb base ruleset was used as a base styleguide to match common styleguides in the JS ecosystem. The specific version of ESLint was used due to a peer dependency requirement by the Airbnb spec.
 - Husky + lint-staged was used to add Git hooks for automatically applying formatting and linting checks when committing code, to ensure all committed code complies with the standard style guide.
 - GitHub Actions was chosen as the CI/CD framework due to ease of use and being natively supported by GitHub.
+- Dependabot was configured to allow for automated dependency upgrades using natively supported tools on GitHub.
 - Devcontainer specs were created to make it easier for developers to contribute to the code in a stable coding environment via Github Codespaces (for cloud development) or VSCode Devcontainers (for local development).
 - GitHub Copilot was used for grunt work (setup of certain project aspects, large-scale refactoring, creating basic automated tests).
 
